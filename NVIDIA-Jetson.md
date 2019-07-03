@@ -2,3 +2,4 @@
 * pw: uwautorccar
 * Power Supply Notes: https://devtalk.nvidia.com/default/topic/1048640/power-supply-considerations-for-jetson-nano-developer-kit/
 
+* jetson-nano-sd-r32.1.1-2019-05-31.zip is the version installed on microSD card (June 28, 2019)
