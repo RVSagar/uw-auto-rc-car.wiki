@@ -1,0 +1,10 @@
+To order:
+
+https://www.amazon.ca/Logitech-940-000142-F710-Wireless-Gamepad/dp/B00CJAEX5M/ref=sr_1_2_sspa?keywords=logitech+gamepad&qid=1562257780&s=gateway&sr=8-2-spons&psc=1 (Logitech Gamepad)
+
+https://www.amazon.ca/AmazonBasics-Port-USB-Power-Adapter/dp/B00E6GX4BG/ref=sr_1_6?keywords=7+port+usb+hub&qid=1562258242&s=gateway&sr=8-6 (7 port USB Hub)
+
+https://www.amazon.ca/Uxcell-a14052200ux0445-100Pcs-Standard-Circuit/dp/B00R1LEP6G/ref=sr_1_5?keywords=2+pin+jumper&qid=1562258560&s=gateway&sr=8-5 (2 pin jumpers for Jetson Nano)
+
+https://www.amazon.ca/WISE-TIGER-Adapter-600Mbps-Wireless/dp/B01M0Q51UI/ref=sr_1_4?keywords=wifi+adapter+with+antenna&qid=1562259340&s=electronics&sr=1-4 (TP-Link Wifi Dongle for Jetson Nano)
+
