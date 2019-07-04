@@ -13,3 +13,4 @@ Side note on git submodules:
 * [Deleting Git Submodules](https://gist.github.com/myusuf3/7f645819ded92bda6677)
 
 To stop LIDAR motor: rosservice call /stop_motor
+
