@@ -8,3 +8,4 @@ https://www.amazon.ca/Uxcell-a14052200ux0445-100Pcs-Standard-Circuit/dp/B00R1LEP
 
 https://www.amazon.ca/WISE-TIGER-Adapter-600Mbps-Wireless/dp/B01M0Q51UI/ref=sr_1_4?keywords=wifi+adapter+with+antenna&qid=1562259340&s=electronics&sr=1-4 (TP-Link Wifi Dongle for Jetson Nano)
 
+https://www.amazon.ca/Charmast-Portable-Charger-External-Nintendo/dp/B07KG3NS33/ref=sr_1_10?keywords=5v+3a+power+bank&qid=1562261168&s=gateway&sr=8-10 (Powerbank to Power Jetson)
