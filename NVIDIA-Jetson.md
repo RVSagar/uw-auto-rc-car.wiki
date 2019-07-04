@@ -6,3 +6,17 @@
 * https://www.stereolabs.com/blog/ros-and-nvidia-jetson-nano/ installing ROS Melodic on Jetson Nano
 
 * Jetson power stuff: https://www.jetsonhacks.com/2019/04/10/jetson-nano-use-more-power/
+
+* Stuff I installed on Jetson Nano:
+
+https://github.com/Slamtec/rplidar_ros
+https://github.com/NickL77/RPLidar_Hector_SLAM
+https://github.com/orbbec/ros_astra_camera
+https://github.com/orbbec/ros_astra_launch
+https://github.com/introlab/rtabmap_ros (installed via sudo apt-get install ros-melodic-rtabmap-ros
+
+and related dependencies that came up when trying to get each of those up and running.
+openni-2
+
+
+
