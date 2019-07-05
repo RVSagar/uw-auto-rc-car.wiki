@@ -10,9 +10,6 @@ https://www.amazon.ca/Upgraded-Viden-Wireless-Compatible-10-4-10-11-4/dp/B07RNWJ
 
 https://www.amazon.ca/Charmast-Portable-Charger-External-Nintendo/dp/B07KG3NS33/ref=sr_1_10?keywords=5v+3a+power+bank&qid=1562261168&s=gateway&sr=8-10 (Powerbank to Power Jetson)
 
-
-Battery Connector for VESC
-
 https://www.amazon.ca/FLY-RC-Connector-11-8inch-Silicone/dp/B07C2QV9WF/ref=sr_1_3?keywords=trx+male+cable&qid=1562349685&refinements=p_85%3A5690392011&rnid=5690384011&rps=1&s=gateway&sr=8-3 (Connectors for VESC)
 
 
