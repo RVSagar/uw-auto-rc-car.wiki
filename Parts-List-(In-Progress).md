@@ -6,7 +6,7 @@ https://www.amazon.ca/AmazonBasics-Port-USB-Power-Adapter/dp/B00E6GX4BG/ref=sr_1
 
 https://www.amazon.ca/Uxcell-a14052200ux0445-100Pcs-Standard-Circuit/dp/B00R1LEP6G/ref=sr_1_5?keywords=2+pin+jumper&qid=1562258560&s=gateway&sr=8-5 (2 pin jumpers for Jetson Nano)
 
-https://www.amazon.ca/Upgraded-Viden-Wireless-Compatible-10-4-10-11-4/dp/B07RNWJYLG/ref=sr_1_1_sspa?keywords=wifi+dongle&qid=1562347957&s=gateway&sr=8-1-spons&psc=1(Wifi Dongle for Jetson Nano)
+https://www.amazon.ca/Upgraded-Viden-Wireless-Compatible-10-4-10-11-4/dp/B07RNWJYLG/ref=sr_1_1_sspa?keywords=wifi+dongle&qid=1562347957&s=gateway&sr=8-1-spons&psc=1 (Wifi Dongle for Jetson Nano)
 
 https://www.amazon.ca/Charmast-Portable-Charger-External-Nintendo/dp/B07KG3NS33/ref=sr_1_10?keywords=5v+3a+power+bank&qid=1562261168&s=gateway&sr=8-10 (Powerbank to Power Jetson)
 
