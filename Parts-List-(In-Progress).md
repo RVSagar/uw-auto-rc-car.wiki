@@ -14,6 +14,6 @@ https://www.amazon.ca/FLY-RC-Connector-11-8inch-Silicone/dp/B07C2QV9WF/ref=sr_1_
 
 https://www.amazon.ca/16-Channel-Steering-Controller-forSG90-Arduino/dp/B07GYVKJ5B/ref=sr_1_2_sspa?keywords=servo+driver&qid=1562351189&s=gateway&sr=8-2-spons&psc=1&smid=A28ZWXW3ZSVNZU (Servo Driver)
 
-
+https://www.amazon.ca/Assortment-Prototyping-Accessories-Quadcopter-Screwdriver/dp/B073ZC6PB9/ref=sr_1_2?keywords=standoffs&qid=1562351519&s=gateway&sr=8-2 (Standoffs)
 
 
