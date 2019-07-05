@@ -4,7 +4,7 @@ https://www.amazon.ca/Logitech-940-000142-F710-Wireless-Gamepad/dp/B00CJAEX5M/re
 
 https://www.amazon.ca/AmazonBasics-Port-USB-Power-Adapter/dp/B00E6GX4BG/ref=sr_1_6?keywords=7+port+usb+hub&qid=1562258242&s=gateway&sr=8-6 (7 port USB Hub)
 
-https://www.amazon.ca/Uxcell-a14052200ux0445-100Pcs-Standard-Circuit/dp/B00R1LEP6G/ref=sr_1_5?keywords=2+pin+jumper&qid=1562258560&s=gateway&sr=8-5 (2 pin jumpers for Jetson Nano)
+https://www.amazon.ca/Dupont-Femaleto-Female-Headers-High-Grade/dp/B07B47G422/ref=sr_1_1?keywords=headerpin+cables&qid=1562350760&s=gateway&sr=8-1-spell (Wiring, pin headers for connecting peripherals to Jetson Nano)
 
 https://www.amazon.ca/Upgraded-Viden-Wireless-Compatible-10-4-10-11-4/dp/B07RNWJYLG/ref=sr_1_1_sspa?keywords=wifi+dongle&qid=1562347957&s=gateway&sr=8-1-spons&psc=1 (Wifi Dongle for Jetson Nano)
 
