@@ -2,7 +2,7 @@ USE VESC TOOL 0.94 with our Maytech VESC: https://drive.google.com/file/d/1vfRD2
 
 Use this fork: https://github.com/erwincoumans/vesc
 
-`sudo apt-get install ros-melodic-ackermann-msgs`
-`sudo apt-get install ros-melodic-serial`
+* `sudo apt-get install ros-melodic-ackermann-msgs`
+* `sudo apt-get install ros-melodic-serial`
 
 
