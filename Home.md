@@ -6,3 +6,5 @@ Welcome to the uw-auto-rc-car wiki!
 https://racecarj.com/pages/build-instructions
 
 https://github.com/rpasichnyk/vesc_tool/releases/tag/v0.95
+
+# sudo apt-get install python-catkin-tools
