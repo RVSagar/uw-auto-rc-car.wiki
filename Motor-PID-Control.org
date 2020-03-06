@@ -16,11 +16,11 @@ In order to control the motors, we need to wire the motors to the Arduino Board 
       * encoder3pinB = A3; //Encoder3 B pin --> analog pin A3
 
 After successfully wiring the motors, we upload the code and open the serial monitor where we will be getting outputs of the speeds of the four motors. It will look something like this:
-* motor 0: 2.77 motor 1: 2.61 motor 2: 2.69 motor 3: 2.63
-* motor 0: 2.77 motor 1: 2.80 motor 2: 2.57 motor 3: 2.78
-* motor 0: 2.77 motor 1: 2.73 motor 2: 2.67 motor 3: 2.78
-* motor 0: 2.77 motor 1: 2.61 motor 2: 2.85 motor 3: 2.66
-...
+     * motor 0: 2.77 motor 1: 2.61 motor 2: 2.69 motor 3: 2.63
+     * motor 0: 2.77 motor 1: 2.80 motor 2: 2.57 motor 3: 2.78
+     * motor 0: 2.77 motor 1: 2.73 motor 2: 2.67 motor 3: 2.78
+     * motor 0: 2.77 motor 1: 2.61 motor 2: 2.85 motor 3: 2.66
+     ...
 The target speed of the car is predetermined by the user as a data variable. Initially, the speed is set to be 3 m/s, but the value could be changed based on the performance requirement. In addition, there are three numerical factors that are very important to the PID controller: Kp, Ki, Kd. These values are called PID gains. Changing the PID gains will result in change in the behavior of the system. A good strategy in tuning the PID gains is as follows:
 1. set all gains to zero
 2. increase the P gain until the response to a disturbance is steady oscillation
