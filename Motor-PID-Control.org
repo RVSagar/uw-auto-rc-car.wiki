@@ -3,7 +3,7 @@
 The motors used in our car are FIT0520 DC geared motors. An encoder is attached to the end of the motors which is used to measured speed and the distance traveled by the car in our application.
 
 To test run the motors and see the outputs of the speed of the car, one can connect the motors to the arduino with the DFROBOT Quad Motor Driver Shield. Figure 1 shows the pins on the motor.
-Figure 1: 
+Figure 1: [[https://image.dfrobot.com/image//data/FIT0520/FIT0520(0521,0522)pinmap.png]]
 In order to control the motors, we need to wire the motors to the Arduino Board (with the Quad Motor Driver Shield attached on top) with the following pins:
       encoder0pinA = 2; //Encoder0 A pin --> digital pin 2 on Arduino
       encoder0pinB = A0; //Encoder0 B pin --> analog pin A0
