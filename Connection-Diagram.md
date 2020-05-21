@@ -1,0 +1,1 @@
+This is a rough connection diagram for the current vehicle under development.
