@@ -1,0 +1,16 @@
+### Week 1
+
+- Deep learning overview and crash course
+- Install deep learning tools on computer (Python, Keras, Tensorflow etc.)
+- Train a CNN on the CIFAR-10 and CIFAR-100 datasets
+
+### Week 2
+
+- Continue on CIFAR-10 and CIFAR-100 dataset training
+- Set up ROS and Autonomous RC Car simulator
+    - If your main OS is Windows, you'll need to use a virtual machine to install Ubuntu or dual boot your computer with Ubuntu
+    - The 
+    - Test basic car controls to ensure simulator is setup correctly
+
+### Week 3
+
