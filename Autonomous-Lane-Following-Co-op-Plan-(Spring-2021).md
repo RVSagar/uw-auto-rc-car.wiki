@@ -3,6 +3,7 @@
 - Deep learning overview and crash course
 - Install deep learning tools on computer (Python, Keras, Tensorflow etc.)
 - Train a CNN on the CIFAR-10 and CIFAR-100 datasets
+- The last co-ops put some documentation here:
 
 ### Week 2
 
