@@ -3,7 +3,7 @@
 - Deep learning overview and crash course
 - Install deep learning tools on computer (Python, Keras, Tensorflow etc.)
 - Train a CNN on the CIFAR-10 and CIFAR-100 datasets (follow this tutorial: https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-cifar-10-photo-classification/)
-- The last co-ops put some documentation here: https://github.com/RVSagar/uw-auto-rc-car/tree/deepLearning_neha
+- The last co-ops put some documentation here: https://github.com/RVSagar/uw-auto-rc-car/tree/deepLearning_neha . There are some helpful links and tutorials here to get started especially for installing the deep learning tools.
 
 ### Week 2
 
