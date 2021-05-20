@@ -8,7 +8,7 @@
 ### Week 2
 
 - Continue on CIFAR-10 and CIFAR-100 dataset training
-- Set up ROS and Autonomous RC Car simulator
+- Set up ROS and Autonomous RC Car simulator (instructions here: https://github.com/RVSagar/uw-auto-rc-car)
     - If your main OS is Windows, you'll need to use a virtual machine to install Ubuntu or dual boot your computer with Ubuntu
     - The simulator is based on ROS/Gazebo and Docker, read up on these technologies for a quick understanding
     - Test basic car controls to ensure simulator is setup correctly
