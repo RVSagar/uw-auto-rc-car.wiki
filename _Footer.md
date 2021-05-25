@@ -1,0 +1,1 @@
+Finally got everything installed for the CIFAR-10 tutorial last week in a working state. Got one run through result with it. Going to be trying to run more this week but it will probably take longer since I need to run it from my CPU.
