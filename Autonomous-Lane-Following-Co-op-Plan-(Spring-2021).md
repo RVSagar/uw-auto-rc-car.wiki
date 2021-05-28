@@ -19,3 +19,4 @@
 - Present some learnings from the Deep Learning tutorial (update your issues with an informal summary)
 - Get Ubuntu installed on a VM or Dual-Boot. Get Docker + RC car simulator working
 
+## Week 4
