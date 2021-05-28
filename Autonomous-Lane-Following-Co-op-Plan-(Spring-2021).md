@@ -15,3 +15,7 @@
 
 ### Week 3
 
+- Continue on Week 2 deliverables
+- Present some learnings from the Deep Learning tutorial (update your issues with an informal summary)
+- Get Ubuntu installed on a VM or Dual-Boot. Get Docker + RC car simulator working
+
