@@ -18,5 +18,6 @@
 - Continue on Week 2 deliverables
 - Present some learnings from the Deep Learning tutorial in our weekly meeting (update your issues with an informal summary)
 - Get Ubuntu installed on a VM or Dual-Boot. Get Docker + RC car simulator working
+    - The most performant option will be to dual-boot Ubuntu on your computers but if that's not an option you'd like to take on, you could run a VM. See here: https://www.vmware.com/ca/products/workstation-player/workstation-player-evaluation.html, https://releases.ubuntu.com/20.04/
 
 ## Week 4
