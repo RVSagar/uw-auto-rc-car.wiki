@@ -23,6 +23,7 @@
 
 ## Week 4
 
+- Fix Ubuntu installs. Get Docker + RC car simulator working
 - We'll start looking a bit into some lane-following algorithms now
     - Read through this paper from NVIDIA, outlining a basic lane-following approach: https://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
 - ROS Tutorial (I have to find a good link still)
