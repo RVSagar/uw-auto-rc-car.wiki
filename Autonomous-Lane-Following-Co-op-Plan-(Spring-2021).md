@@ -22,3 +22,7 @@
     - A nice VMWare Workstation Player install guide: https://dellwindowsreinstallationguide.com/vmware-ubuntu-20-04/
 
 ## Week 4
+
+- We'll start looking a bit into some lane-following algorithms now
+    - Read through this paper from NVIDIA, outlining a basic lane-following approach: https://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
+- ROS Tutorial (I have to find a good link still)
