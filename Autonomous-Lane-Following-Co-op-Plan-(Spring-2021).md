@@ -26,4 +26,7 @@
 - Fix Ubuntu installs. Get Docker + RC car simulator working
 - We'll start looking a bit into some lane-following algorithms now
     - Read through this paper from NVIDIA, outlining a basic lane-following approach: https://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
-- ROS Tutorial (I have to find a good link still)
+- ROS Tutorial
+    - I think I've found something decent: https://www.theconstructsim.com/robotigniteacademy_learnros/ros-courses-library/ros-python-course/
+        - Make an account on The Construct and start with this course. It's nice because they have a fully-featured ROS web environment that you can learn from. The associated videos for this course are here: https://www.youtube.com/watch?v=DBFYZRMLr70&list=RDCMUCt6Lag-vv25fTX3e11mVY1Q&index=1
+        - Note: you get 8 hours a day available in the web environment to do programming/etc. using the free tier account.
