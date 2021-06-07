@@ -1,1 +1,0 @@
-Since my internet card did not support Linux, I didn't do much last week once I got Ubuntu dual boot installed. I ordered the BrosTrend AC650 because the reviews were fairly good and it had Linux support. once I get that installed I should be able to get back to working on installing Docker and getting the environment setup.
