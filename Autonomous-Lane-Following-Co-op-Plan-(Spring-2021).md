@@ -30,3 +30,9 @@
     - I think I've found something decent: https://www.theconstructsim.com/robotigniteacademy_learnros/ros-courses-library/ros-python-course/
         - Make an account on The Construct and start with this course. It's nice because they have a fully-featured ROS web environment that you can learn from. The associated videos for this course are here: https://www.youtube.com/watch?v=DBFYZRMLr70&list=RDCMUCt6Lag-vv25fTX3e11mVY1Q&index=1
         - Note: you get 8 hours a day available in the web environment to do programming/etc. using the free tier account.
+
+## Week 4
+- Finish off any week 4 tasks
+    - Get Docker + RC car simulator working
+- Finish reading the NVIDIA paper
+- Finish off ROS tutorial from Udemy. This term we're using this: https://www.udemy.com/course/ros-basics-1/
