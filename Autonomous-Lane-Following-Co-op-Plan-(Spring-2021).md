@@ -42,4 +42,4 @@
 - Finish off ROS Udemy course
 - Review RC car development objectives with Sagar
 - Read NVIDIA paper
-- Start using road_dataset_generation package
+- Start using road_dataset_generation package to generate some road images for training
