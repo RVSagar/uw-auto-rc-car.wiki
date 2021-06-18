@@ -37,3 +37,9 @@
 - Finish reading the NVIDIA paper
 - Finish off ROS tutorial from Udemy. This term we're using this: https://www.udemy.com/course/ros-basics-1/
 - Sagar to be in touch later in the week (Maybe Thursday) to see whether we can squeeze in an hour to explain the RC car simulator. If no time this week, move to the following Monday (Week 6)
+
+## Week 6
+- Finish off ROS Udemy course
+- Review RC car development objectives with Sagar
+- Read NVIDIA paper
+- Start using road_dataset_generation package
