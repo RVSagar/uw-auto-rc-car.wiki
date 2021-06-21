@@ -43,3 +43,6 @@
 - Review RC car development objectives with Sagar
 - Read NVIDIA paper
 - Start using road_dataset_generation package to generate some road images for training
+- Make a branch of the master for your deep learning development
+    - Explore simple_lane_drive.py and come back with any questions (this is to learn the Car API, interfacing with sensors etc.)
+    - Review road_dataset_generation and generate a set of images (generate_dataset.py). Start with a small number of images so you don't fill up your hardrive (e.g. 100).
