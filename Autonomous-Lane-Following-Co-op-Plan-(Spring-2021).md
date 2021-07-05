@@ -51,3 +51,6 @@
 - Read NVIDIA Paper (we'll definitely discuss it this week)
 - Continue on the road_dataset_generation package and generate some road images
 - Train a network using the road images (Setup the basic code structure in Python even if the Network isn't great yet)
+
+## Week 8
+- Continue trying new strategies to improve network accuracy on road dataset images
