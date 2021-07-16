@@ -54,3 +54,11 @@
 
 ## Week 8
 - Continue trying new strategies to improve network accuracy on road dataset images
+
+## Week 9
+- Fix Docker images + development strategy (Liam move to Windows for training, Tily Ubuntu VM + Docker with Tensorflow CPU)
+
+## Week 10
+- Continue Deep Learning Training on Lane Following
+
+## Week 11
