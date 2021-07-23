@@ -62,3 +62,9 @@
 - Continue Deep Learning Training on Lane Following
 
 ## Week 11
+
+## Week 12
+
+## Week 13
+- Try running deep learning lane following models on the Gazebo simulator
+- Improve training accuracy of model
